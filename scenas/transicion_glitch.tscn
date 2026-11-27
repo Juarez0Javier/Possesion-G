@@ -1,0 +1,323 @@
+[gd_scene format=3 uid="uid://c5rebmuovya78"]
+
+[ext_resource type="Shader" uid="uid://b5tm66rrlunj8" path="res://assets/shaders/Squigglevision.gdshader" id="2_7cc4u"]
+[ext_resource type="Texture2D" uid="uid://dv1jkhoda0th3" path="res://assets/menus/fondo.jpg" id="2_lf63w"]
+[ext_resource type="Texture2D" uid="uid://d044edveisqye" path="res://assets/hub/boca.png" id="3_p3b76"]
+[ext_resource type="Texture2D" uid="uid://di2drgcanofef" path="res://assets/hub/ojos3.png" id="4_6tq4q"]
+
+[sub_resource type="Gradient" id="Gradient_7cc4u"]
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.9328358, 1)
+colors = PackedColorArray(0, 0, 0, 0.5529412, 0.90558404, 0.90558404, 0.90558404, 0.5873866, 1, 1, 1, 0.59607846)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_lf63w"]
+noise_type = 2
+frequency = 0.0378
+offset = Vector3(26.3, -1000, 0)
+fractal_type = 2
+fractal_octaves = 10
+fractal_lacunarity = -0.52
+fractal_gain = -0.605
+fractal_weighted_strength = 1.0
+fractal_ping_pong_strength = 12.495
+cellular_distance_function = 1
+cellular_jitter = 3.46
+cellular_return_type = 6
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_gd2ht"]
+width = 1000
+height = 1000
+noise = SubResource("FastNoiseLite_lf63w")
+color_ramp = SubResource("Gradient_7cc4u")
+seamless = true
+invert = true
+in_3d_space = true
+as_normal_map = true
+seamless_blend_skirt = 0.261
+bump_strength = 16.8
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7cc4u"]
+shader = ExtResource("2_7cc4u")
+shader_parameter/scale = Vector2(15, 15)
+shader_parameter/strength = 0.5
+shader_parameter/fps = 15.0
+shader_parameter/noise = SubResource("NoiseTexture2D_gd2ht")
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_rrovp"]
+width = 612
+height = 312
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nyh8d"]
+shader = ExtResource("2_7cc4u")
+shader_parameter/scale = Vector2(10, 10)
+shader_parameter/strength = 0.3
+shader_parameter/fps = 10.0
+shader_parameter/noise = SubResource("NoiseTexture2D_rrovp")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mek3f"]
+atlas = ExtResource("3_p3b76")
+region = Rect2(0, 0, 375, 333)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wj1ab"]
+atlas = ExtResource("3_p3b76")
+region = Rect2(0, 333, 375, 333)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c3b1m"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 0, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wevu"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 0, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1oet5"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 222, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4qlo"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 222, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qomph"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 444, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uo1yu"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 444, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ko7c"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 0, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8mwnw"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 222, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_421rm"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 222, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7bwf"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 0, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmnmc"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(0, 444, 187, 222)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjbgm"]
+atlas = ExtResource("4_6tq4q")
+region = Rect2(187, 444, 187, 222)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_60o6i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mek3f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wj1ab")
+}],
+"loop": 1,
+"name": &"boca",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c3b1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wevu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1oet5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4qlo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qomph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uo1yu")
+}],
+"loop": 1,
+"name": &"ojos",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ko7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8mwnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_421rm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7bwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fmnmc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjbgm")
+}],
+"loop": 1,
+"name": &"ojos1",
+"speed": 5.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_fha5d"]
+offsets = PackedFloat32Array(0, 0.54477614, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.3880597, 0.3880597, 0.3880597, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8mpkp"]
+seed = 106
+frequency = 0.0447
+offset = Vector3(12.1, -10.85, 6.2)
+domain_warp_enabled = true
+domain_warp_type = 2
+domain_warp_amplitude = 15.275
+domain_warp_fractal_type = 2
+domain_warp_fractal_octaves = 10
+domain_warp_fractal_lacunarity = -0.515
+domain_warp_fractal_gain = 11.84
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xkvnc"]
+width = 1000
+height = 10000
+noise = SubResource("FastNoiseLite_8mpkp")
+color_ramp = SubResource("Gradient_fha5d")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_53bms"]
+shader = ExtResource("2_7cc4u")
+shader_parameter/scale = Vector2(8.7, 7.86)
+shader_parameter/strength = 3.545
+shader_parameter/fps = 15.0
+shader_parameter/noise = SubResource("NoiseTexture2D_xkvnc")
+
+[node name="TransicionGlitch" type="Control" unique_id=804879363]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=1641227276]
+modulate = Color(1, 1, 1, 0.44705883)
+material = SubResource("ShaderMaterial_7cc4u")
+position = Vector2(976, 549.5)
+scale = Vector2(3.6888888, 3.125)
+texture = ExtResource("2_lf63w")
+
+[node name="ojos" type="AnimatedSprite2D" parent="." unique_id=1558884349]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_nyh8d")
+position = Vector2(435, 235)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"ojos1"
+frame_progress = 0.08972607
+
+[node name="ojos2" type="AnimatedSprite2D" parent="." unique_id=972956675]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_nyh8d")
+position = Vector2(238, 818)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"ojos1"
+frame = 1
+frame_progress = 0.56896406
+
+[node name="ojos3" type="AnimatedSprite2D" parent="." unique_id=1301718547]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_nyh8d")
+position = Vector2(1291, 701)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"ojos1"
+frame = 1
+frame_progress = 0.56896406
+
+[node name="ojos4" type="AnimatedSprite2D" parent="." unique_id=913005319]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_nyh8d")
+position = Vector2(1699, 225)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"ojos1"
+frame = 1
+frame_progress = 0.56896406
+
+[node name="boca" type="AnimatedSprite2D" parent="." unique_id=1161747351]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(275.00012, 903)
+scale = Vector2(1.5906667, 1.487988)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+
+[node name="boca2" type="AnimatedSprite2D" parent="." unique_id=685867470]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(291, 880.00006)
+scale = Vector2(1.7338885, 1.3448184)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+frame = 1
+frame_progress = 0.20363897
+
+[node name="boca3" type="AnimatedSprite2D" parent="." unique_id=620271289]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(1256.1042, 711.75)
+scale = Vector2(1.5906667, 1.487988)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+
+[node name="boca4" type="AnimatedSprite2D" parent="." unique_id=1829172626]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(1272.1041, 688.75006)
+scale = Vector2(1.7338885, 1.3448184)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+frame = 1
+frame_progress = 0.20363897
+
+[node name="boca5" type="AnimatedSprite2D" parent="." unique_id=129192944]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(400.10422, 297.75)
+scale = Vector2(1.5906667, 1.487988)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+
+[node name="boca6" type="AnimatedSprite2D" parent="." unique_id=494741818]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(416.1041, 274.75012)
+scale = Vector2(1.7338885, 1.3448184)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+frame = 1
+frame_progress = 0.20363897
+
+[node name="boca7" type="AnimatedSprite2D" parent="." unique_id=957488481]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(1647.1042, 257.75)
+scale = Vector2(1.5906667, 1.487988)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+frame_progress = 0.29134247
+
+[node name="boca8" type="AnimatedSprite2D" parent="." unique_id=212615127]
+modulate = Color(1, 1, 1, 0.6156863)
+material = SubResource("ShaderMaterial_53bms")
+position = Vector2(1663.1041, 234.75012)
+scale = Vector2(1.7338885, 1.3448184)
+sprite_frames = SubResource("SpriteFrames_60o6i")
+animation = &"boca"
+frame = 1
+frame_progress = 0.20363897

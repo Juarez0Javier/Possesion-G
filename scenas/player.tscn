@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://7fldybrwk6hf"]
+
+[ext_resource type="Script" uid="uid://febgil71won0" path="res://scrips/player.gd" id="1_0tm2r"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xnvex"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_esmah"]
+
+[node name="player" type="Node3D" unique_id=1441822396]
+
+[node name="player" type="CharacterBody3D" parent="." unique_id=705854099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.417214, 0.93914914, 1.0240057)
+script = ExtResource("1_0tm2r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1147933509]
+shape = SubResource("CapsuleShape3D_xnvex")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="player" unique_id=356520741]
+mesh = SubResource("CapsuleMesh_esmah")
+
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=1170670305]
+transform = Transform3D(-0.028584609, -0.4437143, 0.89571244, -0.014152917, 0.89616835, 0.44348845, -0.9994913, 0, -0.031896472, -0.0050001144, 0.70000005, -0.13999999)
+fov = 37.912136
+
+[node name="SpotLight3D" type="SpotLight3D" parent="player/Camera3D" unique_id=1855102211]
+transform = Transform3D(0.999938, -0.010973019, 0.0019458886, 0.010973015, 0.93896246, -0.34384498, 0.0019459035, 0.34384495, 0.9390245, -0.0085603, -0.4192183, -0.21601391)
+light_color = Color(0.9409202, 0.9243495, 0.78256, 1)
+light_energy = 5.109
+light_indirect_energy = 2.0
+light_volumetric_fog_energy = 1.145
+spot_range = 3.6914902
+spot_angle = 16.013329

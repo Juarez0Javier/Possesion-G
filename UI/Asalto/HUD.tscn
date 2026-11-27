@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dy8vdcga5eoi8"]
 
-[ext_resource type="Script" uid="uid://cwywwuf0ndi56" path="res://UI/hud.gd" id="1_yixhe"]
+[ext_resource type="Script" uid="uid://cwywwuf0ndi56" path="res://UI/Asalto/hud.gd" id="1_yixhe"]
 [ext_resource type="Texture2D" uid="uid://cc4nu1hslfoi7" path="res://2DAssets/Bloody Screen.png" id="2_ijstf"]
 [ext_resource type="Texture2D" uid="uid://difxpi5r6ch1a" path="res://2DAssets/heal-royal-2.png" id="3_4n7mi"]
 

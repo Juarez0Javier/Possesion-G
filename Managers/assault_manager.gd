@@ -14,11 +14,17 @@ var healCast = 2
 
 @onready var PC = $'../PC'
 @onready var HUD = $'../HUD'
+@onready var GOScreen = $'../GameOver'
+
+func _ready() -> void:
+	get_tree().paused = false
 
 func _physics_process(_delta):
 	
 	if health <=0:
-		get_tree().call_deferred("change_scene_to_file","res://Menus/MenuPrincipal/MainMenu.tscn")
+		GOScreen.visible = true
+		get_tree().paused = true
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	pass
 
 func takeDamage(value:float):

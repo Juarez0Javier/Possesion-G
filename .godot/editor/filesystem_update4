@@ -1,7 +1,9 @@
-res://Characters/PlayerCharacter/PlayerCamera/PlayerCamera.tscn
-res://3DAssets/PC Alter/Materials/Ch22_body.tres
 res://Levels/AssaultDemo.tscn
-res://UI/HUD.tscn
-res://UI/hud.gd
-res://Managers/assault_manager.gd
+res://3DAssets/PC Alter/Materials/Ch22_body.tres
 res://Shaders/grey_scale.gdshader
+res://Menus/MenuPerder/MenuPerder.tscn
+res://Menus/MenuPerder/menu_perder.gd
+res://Managers/assault_manager.gd
+res://UI/HUD.tscn
+res://UI/Asalto/HUD.tscn
+res://Menus/MenuPrincipal/MainMenu.tscn

@@ -1,8 +1,8 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795802773
+::res://::1795806356
 icon.svg::CompressedTexture2D::8579742784042457419::1791044859::1795755905::1::::<><><>0<>0<>704a36f1c2fc23f2f69caf4fe74a20d0<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1795755539::0::1::::<><><>0<>0<><>::
-::res://2DAssets/::1795803057
+::res://2DAssets/::1795803058
 Bloody Screen.png::CompressedTexture2D::4973912423567547328::1791148472::1795755906::1::::<><><>0<>0<>4adf6bd25fc42aa3afb09125e2e360cf<>res://.godot/imported/Bloody Screen.png-4e755b507ac0687d7c05324064b30a68.ctex::
 Copper Tetxure.jpg::CompressedTexture2D::8483612833595355157::1791167545::1795755905::1::::<><><>0<>0<>d94754a41c62c223624ea7f0913ea496<>res://.godot/imported/Copper Tetxure.jpg-c9fe92e8a9c75ba2a8768ce71be2f373.s3tc.ctex::
 heal-royal-2.png::CompressedTexture2D::7732518434040913072::1291415851::1795803058::1::::<><><>0<>0<>0f828a01c11e8206194b07576d812e1d<>res://.godot/imported/heal-royal-2.png-716379e5207dc2e907adc2e3121b64b8.ctex::
@@ -95,8 +95,8 @@ Cast.res::Animation::2064704043043433307::1795755915::0::1::::<><><>0<>0<><>::
 Dive.res::Animation::2638689542506584884::1795755915::0::1::::<><><>0<>0<><>::
 Idle.res::Animation::5729722490532049667::1795755916::0::1::::<><><>0<>0<><>::
 Run.res::Animation::4278124657839044852::1795755916::0::1::::<><><>0<>0<><>::
-::res://3DAssets/PC Alter/Materials/::1795802798
-Ch22_body.tres::StandardMaterial3D::4093468258927102259::1795802798::0::1::::<><><>0<>0<><>::uid://blsvdklp8yhyl::::res://3DAssets/PC Alter/PCAlter_Ch22_1001_Diffuse.png<>uid://cdqob5dwk3ooe::::res://3DAssets/PC Alter/PCAlter_Ch22_1001_Normal.png
+::res://3DAssets/PC Alter/Materials/::1795806421
+Ch22_body.tres::StandardMaterial3D::4093468258927102259::1795806421::0::1::::<><><>0<>0<><>::uid://blsvdklp8yhyl::::res://3DAssets/PC Alter/PCAlter_Ch22_1001_Diffuse.png<>uid://cdqob5dwk3ooe::::res://3DAssets/PC Alter/PCAlter_Ch22_1001_Normal.png
 Ch22_hair.tres::StandardMaterial3D::4104332212921640204::1795623167::0::1::::<><><>0<>0<><>::uid://motfysptqxie::::res://3DAssets/PC Alter/PCAlter_Ch22_1002_Diffuse.png<>uid://btq5l8b8k1kqa::::res://3DAssets/PC Alter/PCAlter_Ch22_1002_Normal.png
 ::res://3DAssets/PC Alter/Mesh/::1795755916
 PCAlter_Mesh.res::ArrayMesh::1018335469762409562::1795755916::0::1::::<><><>0<>0<><>::uid://byk53ay3pte2f::::res://3DAssets/PC Alter/Materials/Ch22_body.tres
@@ -140,14 +140,21 @@ free_state.gd::GDScript::1048276176892788922::1795798404::0::1::::FreeStateCamer
 locked_state.gd::GDScript::220696335143434706::1795798687::0::1::::LockedStateCamera<>CameraState<><>0<>0<><>::
 PlayerCamera.tscn::PackedScene::1270370231239385099::1795802798::0::1::::<><><>0<>0<><>::uid://bstx7nd3jt16m::::res://Characters/PlayerCharacter/PlayerCamera/player_camera.gd<>uid://o617qseek6bm::::res://Characters/PlayerCharacter/PlayerCamera/free_state.gd<>uid://de53o4xwdeuc::::res://Characters/PlayerCharacter/PlayerCamera/locked_state.gd
 player_camera.gd::GDScript::3690497371466366970::1795798208::0::1::::<>Node<><>0<>0<><>::
-::res://Levels/::1795802802
-AssaultDemo.tscn::PackedScene::3291264545525419446::1795802802::0::1::::<><><>0<>0<><>::uid://dd4au8viuuhhd::::res://Managers/assault_manager.gd<>uid://bau6ao7hpkv82::::res://2DAssets/Concrete/Concrete044D_1K-PNG.tres<>uid://bl58y0jymthcl::::res://3DAssets/Debri/low_poly_heap_of_construction_debris_bricks.glb<>uid://b4ycmube50vaq::::res://Characters/PlayerCharacter/PCAlt.tscn<>uid://d3jle1aaoi3wn::::res://3DAssets/Ruin Building/ruin_building.glb<>uid://d1x2tv21xep0p::::res://Characters/Enemies/Enemy1/Enemy.tscn<>uid://dy8vdcga5eoi8::::res://UI/HUD.tscn
-::res://Managers/::1795796562
-assault_manager.gd::GDScript::7429733018841683757::1795796562::0::1::::<>Node<><>0<>0<><>::
-::res://Menus/::1795718773
+::res://Levels/::1795806475
+AssaultDemo.tscn::PackedScene::3291264545525419446::1795806898::0::1::::<><><>0<>0<><>::uid://dd4au8viuuhhd::::res://Managers/assault_manager.gd<>uid://bau6ao7hpkv82::::res://2DAssets/Concrete/Concrete044D_1K-PNG.tres<>uid://bl58y0jymthcl::::res://3DAssets/Debri/low_poly_heap_of_construction_debris_bricks.glb<>uid://b4ycmube50vaq::::res://Characters/PlayerCharacter/PCAlt.tscn<>uid://d3jle1aaoi3wn::::res://3DAssets/Ruin Building/ruin_building.glb<>uid://d1x2tv21xep0p::::res://Characters/Enemies/Enemy1/Enemy.tscn<>uid://dy8vdcga5eoi8::::res://UI/HUD.tscn
+::res://Managers/::1795806753
+assault_manager.gd::GDScript::7429733018841683757::1795806809::0::1::::AssaultState<>Node<><>0<>0<><>::
+::res://Menus/::1795806518
+::res://Menus/MenuPerder/::1795806753
+MenuPerder.tscn::PackedScene::5750932313758400211::1795806809::0::1::::<><><>0<>0<><>::uid://dew5gl6ocbv3d::::res://Menus/MenuPerder/menu_perder.gd
+menu_perder.gd::GDScript::7487266587051792695::1795806735::0::1::::<>Control<><>0<>0<><>::
 ::res://Menus/MenuPrincipal/::1795749651
 MainMenu.tscn::PackedScene::648869729168209748::1795734066::0::1::::<><><>0<>0<><>::uid://6l82aar1i4gd::::res://Menus/MenuPrincipal/main_menu.gd
 main_menu.gd::GDScript::2200614186077882051::1795749651::0::1::::<>Control<><>0<>0<><>::
-::res://UI/::1795661355
-hud.gd::GDScript::6367917114171530243::1794005840::0::1::::<>Control<><>0<>0<><>::
-HUD.tscn::PackedScene::8913199292861653993::1795661355::0::1::::<><><>0<>0<><>::uid://cwywwuf0ndi56::::res://UI/hud.gd<>uid://cc4nu1hslfoi7::::res://2DAssets/Bloody Screen.png
+::res://Shaders/::1795806421
+grey_scale.gdshader::Shader::4490975243098922842::1795806421::0::1::::<><><>0<>0<><>::
+M_greyscale_shader.tres::ShaderMaterial::322742627501938378::1795805733::0::1::::<><><>0<>0<><>::uid://b48pyajd0s4e5::::res://Shaders/grey_scale.gdshader
+::res://UI/::1795805851
+::res://UI/Asalto/::0
+hud.gd::GDScript::6367917114171530243::1795805833::0::1::::<>Control<><>0<>0<><>::
+HUD.tscn::PackedScene::8913199292861653993::1795806898::0::1::::<><><>0<>0<><>::uid://cwywwuf0ndi56::::res://UI/hud.gd<>uid://cc4nu1hslfoi7::::res://2DAssets/Bloody Screen.png<>uid://difxpi5r6ch1a::::res://2DAssets/heal-royal-2.png

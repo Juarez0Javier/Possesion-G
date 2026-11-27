@@ -6,7 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://b4ycmube50vaq" path="res://Characters/PlayerCharacter/PCAlt.tscn" id="3_1ruwb"]
 [ext_resource type="PackedScene" uid="uid://d3jle1aaoi3wn" path="res://3DAssets/Ruin Building/ruin_building.glb" id="4_7brhr"]
 [ext_resource type="PackedScene" uid="uid://d1x2tv21xep0p" path="res://Characters/Enemies/Enemy1/Enemy.tscn" id="5_1ruwb"]
-[ext_resource type="PackedScene" uid="uid://dy8vdcga5eoi8" path="res://UI/HUD.tscn" id="5_jfdrv"]
+[ext_resource type="PackedScene" uid="uid://dy8vdcga5eoi8" path="res://UI/Asalto/HUD.tscn" id="5_jfdrv"]
+[ext_resource type="PackedScene" uid="uid://cn62arlaftabj" path="res://Menus/MenuPerder/MenuPerder.tscn" id="7_bmwoc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2820y"]
 sky_top_color = Color(0.50402737, 0.4530687, 0.5142191, 1)
@@ -40,7 +41,7 @@ bottom_radius = 8.133301
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_n6qba"]
 radius = 8.167969
 
-[node name="Node3D" type="Node3D" unique_id=339048527]
+[node name="AsaltoDemo" type="Node3D" unique_id=339048527]
 
 [node name="AssaultaManager" type="Node" parent="." unique_id=886630873 groups=["GameState"]]
 script = ExtResource("1_uhohc")
@@ -350,6 +351,9 @@ shape = SubResource("CylinderShape3D_n6qba")
 transform = Transform3D(-0.8507072, 0, -0.29376408, 0, 0.9, 0, 0.29376408, 0, -0.8507072, 0.74051094, 0, 0.3518492)
 
 [node name="HUD" parent="." unique_id=1176103183 instance=ExtResource("5_jfdrv")]
+
+[node name="GameOver" parent="." unique_id=1082156092 instance=ExtResource("7_bmwoc")]
+visible = false
 
 [node name="Global Camera" type="Camera3D" parent="." unique_id=97644976]
 transform = Transform3D(-1, 8.629819e-08, -1.3977261e-08, 0, 0.15988123, 0.98713624, 8.742278e-08, 0.98713624, -0.15988123, 0, 10.241523, -4.07512)

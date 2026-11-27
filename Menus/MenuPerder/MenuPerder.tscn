@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://cn62arlaftabj"]
+
+[ext_resource type="Script" uid="uid://dew5gl6ocbv3d" path="res://Menus/MenuPerder/menu_perder.gd" id="1_lm3mg"]
+
+[node name="GameOver" type="Control" unique_id=1082156092]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lm3mg")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2136240832]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.99700004
+offset_bottom = -0.056030273
+color = Color(0.5403594, 0.5403594, 0.5403594, 0.35686275)
+
+[node name="Title" type="Label" parent="." unique_id=544844965]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99200004
+anchor_bottom = 0.34100002
+offset_left = 2.0
+offset_top = 83.0
+offset_right = 7.2159424
+offset_bottom = 62.031982
+theme_override_font_sizes/font_size = 80
+text = "Perdiste"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VolvBttn" type="Button" parent="." unique_id=1712698573]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 443.0
+offset_top = 420.0
+offset_right = -439.0
+offset_bottom = -152.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "Volver
+"
+
+[connection signal="pressed" from="VolvBttn" to="." method="_on_volv_bttn_pressed"]

@@ -1,9 +1,11 @@
-res://Levels/AssaultDemo.tscn
+res://Menus/MenuPrincipal/MainMenu.tscn
 res://3DAssets/PC Alter/Materials/Ch22_body.tres
 res://Shaders/grey_scale.gdshader
+res://Levels/Horror/HorrorDemo.tscn
+res://scenas/player.tscn
+res://scrips/player.gd
+res://scrips/sistemamiedo.gd
 res://Menus/MenuPerder/MenuPerder.tscn
-res://Menus/MenuPerder/menu_perder.gd
-res://Managers/assault_manager.gd
-res://UI/HUD.tscn
-res://UI/Asalto/HUD.tscn
-res://Menus/MenuPrincipal/MainMenu.tscn
+res://scrips/zona_segura.gd
+res://Characters/PlayerCharacter/PC.tscn
+res://Characters/PlayerCharacter/pc_asalto.gd

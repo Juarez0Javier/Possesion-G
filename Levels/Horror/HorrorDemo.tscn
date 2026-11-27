@@ -13,6 +13,7 @@
 [ext_resource type="Shader" uid="uid://bypm15nmywjdm" path="res://assets/shaders/niebla.gdshader" id="10_7bhxc"]
 [ext_resource type="Script" uid="uid://b7kh8x3200p7l" path="res://scrips/hud.gd" id="11_4f12h"]
 [ext_resource type="Shader" uid="uid://c12574yda74gl" path="res://assets/shaders/distorcion.gdshader" id="12_q8dtr"]
+[ext_resource type="PackedScene" uid="uid://cn62arlaftabj" path="res://Menus/MenuPerder/MenuPerder.tscn" id="14_hlhqn"]
 
 [sub_resource type="Gradient" id="Gradient_7bhxc"]
 colors = PackedColorArray(0.06666667, 0.105882354, 0.16470589, 1, 0.76862746, 0.78431374, 0.8862745, 1)
@@ -162,7 +163,7 @@ shader_parameter/speed = 3.2470001542325
 [node name="entra" parent="." unique_id=2010793238 instance=ExtResource("1_hi15h")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.5669022, 0, 0.042225122)
 
-[node name="Cube_001" parent="entra" index="0" unique_id=1860645262]
+[node name="Cube_001" parent="entra" index="0" unique_id=366032769]
 material_override = SubResource("ShaderMaterial_mxflk")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="entra/Cube_001" index="0" unique_id=915974520]
@@ -180,7 +181,7 @@ omni_attenuation = 0.704
 [node name="hosp2" parent="." unique_id=1301067714 instance=ExtResource("2_7n06n")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.5182936, 0, 0.048630357)
 
-[node name="Cube_003" parent="hosp2" index="0" unique_id=2049397641]
+[node name="Cube_003" parent="hosp2" index="0" unique_id=1479053091]
 material_override = SubResource("ShaderMaterial_q8dtr")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="hosp2/Cube_003" index="0" unique_id=1244743234]
@@ -199,7 +200,7 @@ omni_attenuation = 0.704
 [node name="conecion" parent="." unique_id=1601096747 instance=ExtResource("3_snoi3")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.4716387, 0, 0.039396763)
 
-[node name="Cube_002" parent="conecion" index="0" unique_id=867119171]
+[node name="Cube_002" parent="conecion" index="0" unique_id=1690629254]
 material_override = SubResource("ShaderMaterial_7bhxc")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="conecion/Cube_002" index="0" unique_id=1680814713]
@@ -217,7 +218,7 @@ omni_attenuation = 0.8
 [node name="hos1" parent="." unique_id=314893040 instance=ExtResource("4_lusxc")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.4953713, 0, 0.06698036)
 
-[node name="Cube_004" parent="hos1" index="0" unique_id=1384341438]
+[node name="Cube_004" parent="hos1" index="0" unique_id=623115425]
 material_override = SubResource("ShaderMaterial_4f12h")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="hos1/Cube_004" index="0" unique_id=255762322]
@@ -249,7 +250,7 @@ omni_attenuation = 0.8
 [node name="pasi" parent="." unique_id=1656450113 instance=ExtResource("5_mxflk")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.4778318, 0, 0)
 
-[node name="Cube_005" parent="pasi" index="0" unique_id=374697407]
+[node name="Cube_005" parent="pasi" index="0" unique_id=1101335221]
 material_override = SubResource("ShaderMaterial_c1808")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="pasi/Cube_005" index="0" unique_id=756144886]
@@ -264,11 +265,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.3337646, 0, 0)
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 7.8140144, 8.431863, 6.0203934)
 mesh = SubResource("BoxMesh_7bhxc")
 
-[node name="SistemaMiedo" type="Node" parent="." unique_id=1913658240 groups=["sistema_miedo"]]
+[node name="SistemaMiedo" type="Node" parent="." unique_id=1913658240 node_paths=PackedStringArray("escena_game_over") groups=["sistema_miedo"]]
 script = ExtResource("9_7bhxc")
 perdida_por_segundo = 3.0
 recuperacion_por_segundo = 1.0
-escena_game_over = "uid://cn62arlaftabj"
+escena_game_over = NodePath("../HUD/GameOver")
 tiempo_game_over = 2.0
 
 [node name="ControlLucesMiedo" type="Node" parent="." unique_id=1580146033]
@@ -310,7 +311,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Distorsion" type="ColorRect" parent="HUD/Control" unique_id=29075621]
+[node name="Distorsion" type="ColorRect" parent="HUD/Control" unique_id=29075621 groups=["distorsion_miedo"]]
 material = SubResource("ShaderMaterial_aulqs")
 layout_mode = 0
 offset_left = -23.0
@@ -342,6 +343,8 @@ theme_override_font_sizes/font_size = 20
 layout_mode = 2
 theme_override_colors/font_color = Color(0.51978225, 0, 0.28810883, 1)
 theme_override_font_sizes/font_size = 18
+
+[node name="GameOver" parent="HUD" unique_id=1082156092 instance=ExtResource("14_hlhqn")]
 
 [connection signal="body_entered" from="ZonaSegura" to="ZonaSegura" method="_on_body_entered"]
 [connection signal="body_exited" from="ZonaSegura" to="ZonaSegura" method="_on_body_exited"]

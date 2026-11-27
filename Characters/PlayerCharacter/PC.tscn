@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cywfv8i530ish"]
 
 [ext_resource type="PackedScene" uid="uid://c7rslkwoc7a1q" path="res://3DAssets/PC/PCInhereted.tscn" id="1_1sw44"]
-[ext_resource type="Script" uid="uid://uk78hcxfc3u0" path="res://Characters/PlayerCharacter/pc.gd" id="1_krpyl"]
+[ext_resource type="Script" uid="uid://uk78hcxfc3u0" path="res://Characters/PlayerCharacter/pc_asalto.gd" id="1_krpyl"]
 [ext_resource type="PackedScene" uid="uid://sdm2u18jrjx8" path="res://Characters/PlayerCharacter/PlayerCamera/PlayerCamera.tscn" id="3_0sryv"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fe1il"]

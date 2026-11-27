@@ -47,7 +47,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y -= gravity * delta
 
 	# AGACHARSE
-	var is_ducking := Input.is_action_pressed("duck")
+	var is_ducking := Input.is_action_pressed("Duck")
 
 	var current_speed := speed
 
@@ -59,17 +59,17 @@ func _physics_process(delta: float) -> void:
 	var input_z := 0.0
 
 	# IZQUIERDA Y DERECHA
-	if Input.is_action_pressed("MoveLeft") or Input.is_physical_key_pressed(KEY_A):
+	if Input.is_action_pressed("MoveLeft"):
 		input_x -= 1.0
 
-	if Input.is_action_pressed("MoveRight") or Input.is_physical_key_pressed(KEY_D):
+	if Input.is_action_pressed("MoveRight"):
 		input_x += 1.0
 
 	# ADELANTE Y ATRÁS
-	if Input.is_action_pressed("MoveForward") or Input.is_physical_key_pressed(KEY_W):
+	if Input.is_action_pressed("MoveForward"):
 		input_z += 1.0
 
-	if Input.is_action_pressed("MoveBack") or Input.is_physical_key_pressed(KEY_S):
+	if Input.is_action_pressed("MoveBack"):
 		input_z -= 1.0
 
 	var input_direction := Vector2(input_x, input_z).normalized()

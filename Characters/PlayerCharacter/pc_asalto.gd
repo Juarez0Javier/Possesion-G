@@ -74,7 +74,7 @@ func get_composite_velocity(target: Node3D):
 	var groundedTarget = target.global_position
 	groundedTarget.y = 0
 	
-	var fowardAxis = Input.get_axis("MoveBack", "MoveFoward")
+	var fowardAxis = Input.get_axis("MoveBack", "MoveForward")
 	var orbitAxis = Input.get_axis("MoveLeft","MoveRight")
 	if playerCamera.cameraLock:
 		fowardAxis *= -1

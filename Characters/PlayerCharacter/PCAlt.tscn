@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4ycmube50vaq"]
 
-[ext_resource type="Script" uid="uid://uk78hcxfc3u0" path="res://Characters/PlayerCharacter/pc.gd" id="1_42ryc"]
+[ext_resource type="Script" uid="uid://uk78hcxfc3u0" path="res://Characters/PlayerCharacter/pc_asalto.gd" id="1_42ryc"]
 [ext_resource type="PackedScene" uid="uid://dr780ocxwvrgd" path="res://3DAssets/PC Alter/PCAlterInhereted.tscn" id="2_n0vxy"]
 [ext_resource type="PackedScene" uid="uid://sdm2u18jrjx8" path="res://Characters/PlayerCharacter/PlayerCamera/PlayerCamera.tscn" id="3_f0foo"]
 

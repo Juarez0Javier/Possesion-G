@@ -12,7 +12,7 @@ signal miedo_agotado
 @export var recuperacion_por_segundo: float = 3.0
 
 @export_group("Game Over")
-@export_file("*.tscn") var escena_game_over: String = "res://Menus/MenuPrincipal/MenuPerder.tscn"
+@export var escena_game_over: Control
 @export var tiempo_game_over: float = 3.0
 
 var miedo: float = 100.0
@@ -61,7 +61,7 @@ func salir_zona_segura() -> void:
 	zonas_seguras = maxi(0, zonas_seguras - 1)
 	print("Salió de zona segura. Zonas activas: ", zonas_seguras)
 
-
+## Evento Perder
 func activar_evento() -> void:
 	if evento_activado:
 		return
@@ -83,10 +83,12 @@ func activar_evento() -> void:
 			material.set_shader_parameter("speed", 25.0)
 
 	miedo_agotado.emit()
-
+	
+	distorsion.visible = false
+	escena_game_over.visible = true
+	get_tree().paused = true
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	
 	await get_tree().create_timer(tiempo_game_over).timeout
-
-	if ResourceLoader.exists(escena_game_over):
-		get_tree().change_scene_to_file(escena_game_over)
-	else:
-		push_error("No se encontró la escena: " + escena_game_over)
+	
+	

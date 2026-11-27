@@ -14,6 +14,7 @@ shader_parameter/frequency = 35.9170016585575
 shader_parameter/speed = 4.23600020121
 
 [node name="MainMenu" type="Control" unique_id=1082156092]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://d1x2tv21xep0p"]
+
+[ext_resource type="PackedScene" uid="uid://b4df2yprjhsf5" path="res://3DAssets/Ememy/EnemyInhereted.tscn" id="1_1oqew"]
+[ext_resource type="Script" uid="uid://co1es5nb4ondf" path="res://Characters/Enemies/Enemy1/enemy.gd" id="1_tcaex"]
+[ext_resource type="Script" uid="uid://pcfwywh5xq64" path="res://Characters/Enemies/Enemy1/enemy_controller.gd" id="2_mfhi6"]
+[ext_resource type="PackedScene" uid="uid://cpgnrwf2jxpvx" path="res://Characters/Enemies/TargetPoint.tscn" id="4_q4ysn"]
+[ext_resource type="Script" uid="uid://c3am6ykbomssv" path="res://Characters/Enemies/target_point.gd" id="5_dcejp"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kye67"]
+height = 1.9243164
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_1oqew"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcaex"]
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mfhi6"]
+bg_color = Color(0.8064724, 0.5255651, 0.24111378, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+
+[node name="Enemy" type="CharacterBody3D" unique_id=606706289]
+script = ExtResource("1_tcaex")
+
+[node name="AI Controler" type="Node" parent="." unique_id=1260147611]
+script = ExtResource("2_mfhi6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1464384086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0211582, 0.12877345)
+shape = SubResource("CapsuleShape3D_kye67")
+debug_color = Color(0, 0.6, 0.69803923, 0)
+
+[node name="Enemy" parent="." unique_id=1634313502 instance=ExtResource("1_1oqew")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=181294640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.8499042, 0.035494328, 2.1362262, -0.08803582)
+billboard = 1
+texture = SubResource("ViewportTexture_1oqew")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=62550192]
+size = Vector2i(175, 17)
+
+[node name="ProgressBar" type="ProgressBar" parent="Sprite3D/SubViewport" unique_id=1612702839]
+offset_right = 175.0
+offset_bottom = 17.0
+theme_override_styles/background = SubResource("StyleBoxFlat_tcaex")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mfhi6")
+value = 50.0
+show_percentage = false
+
+[node name="TargetPoint" parent="." unique_id=1299056077 instance=ExtResource("4_q4ysn")]
+script = ExtResource("5_dcejp")

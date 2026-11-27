@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cywfv8i530ish"]
+
+[ext_resource type="PackedScene" uid="uid://c7rslkwoc7a1q" path="res://3DAssets/PC/PCInhereted.tscn" id="1_1sw44"]
+[ext_resource type="Script" uid="uid://uk78hcxfc3u0" path="res://Characters/PlayerCharacter/pc.gd" id="1_krpyl"]
+[ext_resource type="PackedScene" uid="uid://sdm2u18jrjx8" path="res://Characters/PlayerCharacter/PlayerCamera/PlayerCamera.tscn" id="3_0sryv"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fe1il"]
+height = 2.15271
+
+[sub_resource type="SphereMesh" id="SphereMesh_kye67"]
+radius = 0.25
+height = 0.5
+
+[node name="PC" type="CharacterBody3D" unique_id=942135061 node_paths=PackedStringArray("playerCamera") groups=["Player"]]
+script = ExtResource("1_krpyl")
+playerCamera = NodePath("PlayerCamera")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1698866044]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0, 1.0745237, 0)
+shape = SubResource("CapsuleShape3D_fe1il")
+debug_color = Color(0, 0.6, 0.69803923, 0)
+
+[node name="PC" parent="." unique_id=2085576640 instance=ExtResource("1_1sw44")]
+transform = Transform3D(-0.9999998, 0, -1.5099577e-07, 0, 0.9999998, 0, 1.5099577e-07, 0, -0.9999998, 0, 0, 0)
+rotation_order = 0
+
+[node name="CameraFocus" type="Node3D" parent="." unique_id=2147298747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3333893, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CameraFocus" unique_id=1784817044]
+visible = false
+mesh = SubResource("SphereMesh_kye67")
+
+[node name="PlayerCamera" parent="." unique_id=337184625 node_paths=PackedStringArray("player", "lookAt") instance=ExtResource("3_0sryv")]
+player = NodePath("..")
+lookAt = NodePath("../CameraFocus")

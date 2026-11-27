@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cpgnrwf2jxpvx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_68gkr"]
+radius = 0.25
+height = 0.5
+
+[node name="TargetPoint" type="Node3D" unique_id=1299056077 groups=["Target"]]
+
+[node name="CameraFocus" type="Node3D" parent="." unique_id=1128348395]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CameraFocus" unique_id=1413402951]
+visible = false
+mesh = SubResource("SphereMesh_68gkr")

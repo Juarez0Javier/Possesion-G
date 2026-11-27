@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://jik1327fc13u"]
+
+[ext_resource type="Script" uid="uid://6l82aar1i4gd" path="res://Menus/MenuPrincipal/main_menu.gd" id="1_8ntkd"]
+
+[node name="MainMenu" type="Control" unique_id=1082156092]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ntkd")
+
+[node name="Title" type="Label" parent="." unique_id=544844965]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99200004
+anchor_bottom = 0.34100002
+offset_right = 0.21594238
+offset_bottom = 0.031982422
+theme_override_font_sizes/font_size = 80
+text = "Possession"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AssBttn" type="Button" parent="." unique_id=1537257662]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 67.0
+offset_top = 276.0
+offset_right = -815.0
+offset_bottom = -296.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "Jugar como Lila"
+
+[node name="SlthBttn" type="Button" parent="." unique_id=440691841]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 67.0
+offset_top = 396.0
+offset_right = -815.0
+offset_bottom = -176.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "Jugar como Batu"
+
+[node name="ExitBttn" type="Button" parent="." unique_id=1712698573]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 67.0
+offset_top = 516.0
+offset_right = -815.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "Salir"
+
+[connection signal="pressed" from="AssBttn" to="." method="_on_ass_bttn_pressed"]
+[connection signal="pressed" from="SlthBttn" to="." method="_on_slth_bttn_pressed"]
+[connection signal="pressed" from="ExitBttn" to="." method="_on_exit_bttn_pressed"]

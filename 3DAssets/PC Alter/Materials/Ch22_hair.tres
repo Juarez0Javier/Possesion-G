@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://byqf0tgsg0325"]
+
+[ext_resource type="Texture2D" uid="uid://motfysptqxie" path="res://3DAssets/PC Alter/PCAlter_Ch22_1002_Diffuse.png" id="1_tpylj"]
+[ext_resource type="Texture2D" uid="uid://btq5l8b8k1kqa" path="res://3DAssets/PC Alter/PCAlter_Ch22_1002_Normal.png" id="2_3cmd0"]
+
+[resource]
+resource_name = "Ch22_hair"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_tpylj")
+normal_enabled = true
+normal_texture = ExtResource("2_3cmd0")
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5fq7fse2t38o"]
+
+[ext_resource type="Texture2D" uid="uid://j5518kj6jhmw" path="res://3DAssets/Bat/basic_bat_0.jpg" id="1_io1dg"]
+[ext_resource type="Texture2D" uid="uid://dcofayiv3dgif" path="res://3DAssets/Bat/basic_bat_1.png" id="2_hatss"]
+[ext_resource type="Texture2D" uid="uid://nrumui5dc6ga" path="res://3DAssets/Bat/basic_bat_2.jpg" id="3_5dgty"]
+
+[resource]
+resource_name = "nails"
+cull_mode = 2
+albedo_texture = ExtResource("1_io1dg")
+metallic = 1.0
+metallic_texture = ExtResource("2_hatss")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_hatss")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_5dgty")
+ao_enabled = true
+ao_texture = ExtResource("2_hatss")
+metadata/_gltf_primary_texture_coord = 0

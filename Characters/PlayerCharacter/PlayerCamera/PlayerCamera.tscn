@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://sdm2u18jrjx8"]
+
+[ext_resource type="Script" uid="uid://bstx7nd3jt16m" path="res://Characters/PlayerCharacter/PlayerCamera/player_camera.gd" id="1_rqumm"]
+[ext_resource type="Script" uid="uid://o617qseek6bm" path="res://Characters/PlayerCharacter/PlayerCamera/free_state.gd" id="2_ilu10"]
+[ext_resource type="Script" uid="uid://de53o4xwdeuc" path="res://Characters/PlayerCharacter/PlayerCamera/locked_state.gd" id="3_jpaw1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_stxsj"]
+albedo_color = Color(1, 0.27999997, 0.27999997, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_kye67"]
+material = SubResource("StandardMaterial3D_stxsj")
+radius = 0.125
+height = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vspj3"]
+albedo_color = Color(0.27999997, 1, 0.49599993, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_stxsj"]
+material = SubResource("StandardMaterial3D_vspj3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hj8m3"]
+albedo_color = Color(0.98800015, 0.27999997, 1, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_v7t4t"]
+material = SubResource("StandardMaterial3D_hj8m3")
+radius = 0.125
+height = 0.25
+
+[node name="PlayerCamera" type="Node" unique_id=337184625]
+script = ExtResource("1_rqumm")
+
+[node name="FreeState" type="Node" parent="." unique_id=417829097]
+script = ExtResource("2_ilu10")
+
+[node name="LockedState" type="Node" parent="." unique_id=151181406]
+script = ExtResource("3_jpaw1")
+
+[node name="CameraMount" type="Node3D" parent="." unique_id=1616090203]
+top_level = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CameraMount" unique_id=1579540297]
+visible = false
+mesh = SubResource("SphereMesh_kye67")
+
+[node name="CameraNest" type="Node3D" parent="." unique_id=1989088927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, -2.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CameraNest" unique_id=239378365]
+visible = false
+mesh = SubResource("SphereMesh_stxsj")
+
+[node name="FocusPoint" type="Node3D" parent="." unique_id=198060119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.025)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FocusPoint" unique_id=1914268608]
+visible = false
+mesh = SubResource("SphereMesh_v7t4t")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=91412088]
+transform = Transform3D(-1, 0, -8.742278e-08, -3.878176e-08, 0.89621913, 0.44361162, 7.834996e-08, 0.44361162, -0.89621913, 0, 1.8216689, -1.7988639)

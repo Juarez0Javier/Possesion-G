@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cwywwuf0ndi56" path="res://UI/hud.gd" id="1_yixhe"]
 [ext_resource type="Texture2D" uid="uid://cc4nu1hslfoi7" path="res://2DAssets/Bloody Screen.png" id="2_ijstf"]
+[ext_resource type="Texture2D" uid="uid://difxpi5r6ch1a" path="res://2DAssets/heal-royal-2.png" id="3_4n7mi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qdjco"]
 border_width_left = 5
@@ -28,6 +29,10 @@ border_width_right = 5
 border_width_bottom = 5
 border_color = Color(0, 0, 0, 1)
 border_blend = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_fe1il"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_si1fv"]
 
 [node name="HUD" type="Control" unique_id=1176103183]
 layout_mode = 3
@@ -76,3 +81,36 @@ self_modulate = Color(1, 1, 1, 0.4509804)
 position = Vector2(576.00006, 324.49997)
 scale = Vector2(1.4508818, 1.4506726)
 texture = ExtResource("2_ijstf")
+
+[node name="HealIcon" type="MeshInstance2D" parent="." unique_id=59194497]
+clip_children = 1
+position = Vector2(136, 477)
+scale = Vector2(122.5567, 122.55672)
+mesh = SubResource("SphereMesh_fe1il")
+
+[node name="HealRoyal2" type="Sprite2D" parent="HealIcon" unique_id=456172971]
+self_modulate = Color(1, 0.92, 0.92, 1)
+position = Vector2(0, 0.0137931015)
+scale = Vector2(0.004, 0.004)
+texture = ExtResource("3_4n7mi")
+
+[node name="Count" type="MeshInstance2D" parent="." unique_id=395244672]
+self_modulate = Color(0.13, 0.07468499, 0.0403, 0.43137255)
+clip_children = 2
+position = Vector2(137.97736, 415)
+scale = Vector2(40, 40)
+mesh = SubResource("SphereMesh_si1fv")
+
+[node name="HealCountLabel" type="Label" parent="." unique_id=540662358]
+layout_mode = 0
+offset_left = 124.97733
+offset_top = 392.0
+offset_right = 150.97733
+offset_bottom = 434.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.8977677, 0.6510301, 0.26380473, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 30
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1

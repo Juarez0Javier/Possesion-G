@@ -22,6 +22,9 @@ sky_material = SubResource("ProceduralSkyMaterial_2820y")
 background_mode = 2
 sky = SubResource("Sky_qrxgd")
 glow_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.48677617, 0.40360758, 0.5137498, 1)
+fog_density = 0.02
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n6qba"]
 size = Vector3(2.6860962, 1, 3.9448242)
@@ -353,15 +356,24 @@ transform = Transform3D(-1, 8.629819e-08, -1.3977261e-08, 0, 0.15988123, 0.98713
 current = true
 
 [node name="Enemy" parent="." unique_id=606706289 instance=ExtResource("5_1ruwb")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 26.073982, 0.3250003, -6.0573354)
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 26.073982, 0.3250003, -6.0573354)
 
-[node name="Enemy2" parent="." unique_id=1163162609 instance=ExtResource("5_1ruwb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.93425, 0, 0)
+[node name="Enemy2" parent="." unique_id=744463672 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.434952, 0.3250003, 18.56274)
 
-[node name="Enemy3" parent="." unique_id=481844197 instance=ExtResource("5_1ruwb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20.36895)
+[node name="Enemy3" parent="." unique_id=1957987672 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.587693, 0.3250003, 21.25108)
 
-[node name="Enemy4" parent="." unique_id=977201289 instance=ExtResource("5_1ruwb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 26.877026)
+[node name="Enemy4" parent="." unique_id=1229356694 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9325418, 0.3250003, 22.38705)
+
+[node name="Enemy5" parent="." unique_id=1900238701 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9551563, 0.3250003, -24.186638)
+
+[node name="Enemy6" parent="." unique_id=423976485 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.740437, 0.3250003, -1.18754)
+
+[node name="Enemy7" parent="." unique_id=1257410862 instance=ExtResource("5_1ruwb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.735247, 0.3250003, -4.134556)
 
 [connection signal="timeout" from="AssaultaManager/StaminaTimer" to="AssaultaManager" method="_on_stamina_timer_timeout"]

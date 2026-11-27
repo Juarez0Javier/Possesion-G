@@ -43,3 +43,33 @@ func target_lock():
 	playerCamera.playerTarget = camera
 	playerCamera.cameraState = playerCamera.cameraStates["FreeState"]
 	pass
+
+func target_shift_left():
+	var target = shift_target()
+	if target: 
+		playerCamera.lookAt.toggleTargetMarker()
+		target.toggleTargetMarker()
+		playerCamera.lookAt = target
+		playerCamera.playerTarget = target
+	pass
+
+func target_shift_right():
+	var target = shift_target()
+	if target: 
+		playerCamera.lookAt.toggleTargetMarker()
+		target.toggleTargetMarker()
+		playerCamera.lookAt = target
+		playerCamera.playerTarget = target
+	pass
+	
+func shift_target():
+	var targets = get_tree().get_nodes_in_group("Target")
+	var validTargets = []
+	for target in targets:
+		if playerCamera.get_node("Camera3D").is_position_in_frustum(target.global_position) and playerCamera.player.get_node("CameraFocus").global_position.distance_squared_to(target.global_position) <= 100:
+			if playerCamera.lookAt != target:
+				validTargets.append(target)
+	if !validTargets.is_empty():
+		return validTargets[0]
+	return null
+	pass

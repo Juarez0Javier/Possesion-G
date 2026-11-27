@@ -26,3 +26,9 @@ func input_mouse_movement(_x,_y):
 
 func target_lock():
 	pass
+	
+func target_shift_left():
+	pass
+
+func target_shift_right():
+	pass

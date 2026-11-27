@@ -23,3 +23,9 @@ func _physics_process(_delta: float) -> void:
 	
 	if Input.is_action_just_pressed("LockOn"):
 		cameraState.target_lock()
+		
+	if Input.is_action_just_pressed("LockShiftLeft"):
+		cameraState.target_shift_left()
+	
+	if Input.is_action_just_pressed("LockShiftRight"):
+		cameraState.target_shift_right()

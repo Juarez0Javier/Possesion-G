@@ -1,4 +1,5 @@
 extends Node
+class_name AssaultState
 
 var maxHealth = 100.00
 var maxStamina = 100.00
@@ -17,7 +18,7 @@ var healCast = 2
 func _physics_process(_delta):
 	
 	if health <=0:
-		get_tree().call_deferred("change_scene_to_file","res://Menus/MenuPrincipal/ainMenu.tscn")
+		get_tree().call_deferred("change_scene_to_file","res://Menus/MenuPrincipal/MainMenu.tscn")
 	pass
 
 func takeDamage(value:float):

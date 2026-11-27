@@ -67,16 +67,10 @@ func target_lock():
 
 func find_target() -> Node3D:
 	var targets = get_tree().get_nodes_in_group("Target")
+	var validTargets = []
 	for target in targets:
-		if not playerCamera.get_node("Camera3D").is_position_in_frustum(target.global_position):
-			targets.erase(target)
-			print("Dead. Not in Camera. " + target.get_parent().name)
-		if playerCamera.player.get_node("CameraFocus").global_position.distance_squared_to(target.global_position) >= 100:
-			targets.erase(target)
-			print("Dead. Far away. " + target.get_parent().name)
-	if not targets.is_empty():
-		for target in targets:
-			print("Left. "  + target.get_parent().name)
-		print("############")
-		return targets[0]
+		if playerCamera.get_node("Camera3D").is_position_in_frustum(target.global_position) and playerCamera.player.get_node("CameraFocus").global_position.distance_squared_to(target.global_position) <= 100:
+			validTargets.append(target)
+	if !validTargets.is_empty():
+		return validTargets[0]
 	return null

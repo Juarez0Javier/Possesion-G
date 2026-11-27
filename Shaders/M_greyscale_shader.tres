@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://eulr2whnf15o"]
+
+[ext_resource type="Shader" uid="uid://b48pyajd0s4e5" path="res://Shaders/grey_scale.gdshader" id="1_bdmac"]
+
+[resource]
+shader = ExtResource("1_bdmac")

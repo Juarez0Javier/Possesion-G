@@ -1,9 +1,19 @@
 [gd_scene format=3 uid="uid://jik1327fc13u"]
 
 [ext_resource type="Script" uid="uid://6l82aar1i4gd" path="res://Menus/MenuPrincipal/main_menu.gd" id="1_8ntkd"]
+[ext_resource type="Texture2D" uid="uid://cxtb7ry8jftdo" path="res://assets/menus/font.png" id="2_fgcyg"]
+[ext_resource type="FontFile" uid="uid://tsmt2qjurryw" path="res://assets/menus/PermanentMarker-Regular.ttf" id="3_47ffr"]
+[ext_resource type="Shader" uid="uid://c12574yda74gl" path="res://assets/shaders/distorcion.gdshader" id="4_fai0a"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ibnag"]
+shader = ExtResource("4_fai0a")
+shader_parameter/intensidad = 0.0790000037525
+shader_parameter/amplitude_x = 0.0510000024225
+shader_parameter/amplitude_y = 0.0450000021375
+shader_parameter/frequency = 35.9170016585575
+shader_parameter/speed = 4.23600020121
 
 [node name="MainMenu" type="Control" unique_id=1082156092]
-process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,6 +22,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_8ntkd")
 
+[node name="Font" type="Sprite2D" parent="." unique_id=1305565816]
+position = Vector2(573.75, 322.75)
+scale = Vector2(0.6273437, 0.63842595)
+texture = ExtResource("2_fgcyg")
+
 [node name="Title" type="Label" parent="." unique_id=544844965]
 layout_mode = 1
 anchors_preset = -1
@@ -19,7 +34,13 @@ anchor_right = 0.99200004
 anchor_bottom = 0.34100002
 offset_right = 0.21594238
 offset_bottom = 0.031982422
-theme_override_font_sizes/font_size = 80
+theme_override_colors/font_color = Color(0.20784314, 0.10980392, 0.45882353, 1)
+theme_override_colors/font_shadow_color = Color(0.45490196, 0.105882354, 0.2784314, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/shadow_outline_size = 7
+theme_override_fonts/font = ExtResource("3_47ffr")
+theme_override_font_sizes/font_size = 125
 text = "Possession"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -29,12 +50,14 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 67.0
-offset_top = 276.0
-offset_right = -815.0
-offset_bottom = -296.0
+offset_left = 113.91
+offset_top = 286.39
+offset_right = -768.089
+offset_bottom = -285.61
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.45490196, 0.105882354, 0.2784314, 1)
+theme_override_fonts/font = ExtResource("3_47ffr")
 theme_override_font_sizes/font_size = 30
 text = "Jugar como Lila"
 
@@ -43,12 +66,14 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 67.0
-offset_top = 396.0
-offset_right = -815.0
-offset_bottom = -176.0
+offset_left = 759.0
+offset_top = 286.39
+offset_right = -120.45044
+offset_bottom = -285.61
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.36862746, 0.22745098, 0.75686276, 1)
+theme_override_fonts/font = ExtResource("3_47ffr")
 theme_override_font_sizes/font_size = 30
 text = "Jugar como Batu"
 
@@ -57,14 +82,25 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 67.0
-offset_top = 516.0
-offset_right = -815.0
-offset_bottom = -56.0
+offset_left = 433.0
+offset_top = 433.0
+offset_right = -448.9994
+offset_bottom = -139.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.36775964, 0.22718644, 0.7565664, 1)
+theme_override_fonts/font = ExtResource("3_47ffr")
 theme_override_font_sizes/font_size = 30
 text = "Salir"
+
+[node name="Distorsion" type="ColorRect" parent="." unique_id=805154031]
+material = SubResource("ShaderMaterial_ibnag")
+layout_mode = 0
+offset_left = -404.0
+offset_top = -169.0
+offset_right = 1557.0
+offset_bottom = 960.0
+mouse_filter = 2
 
 [connection signal="pressed" from="AssBttn" to="." method="_on_ass_bttn_pressed"]
 [connection signal="pressed" from="SlthBttn" to="." method="_on_slth_bttn_pressed"]
